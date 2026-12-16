@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:01:35+00:00",
+  "generated_at": "2026-12-16T03:05:28+00:00",
   "count": 7,
   "listings": [
     {
@@ -213,7 +213,13 @@
           "url": "https://resize.lockedoncloud.com/lovii-w:2000-h:1414-q:100/85/d9/25/e0/4a/0a/42/b6/9b/2d/e2/8b/57/d7/54/c1.jpg"
         }
       ],
-      "inspection_times": [],
+      "inspection_times": [
+        {
+          "start": "",
+          "end": "",
+          "text": "19-Dec-2026 12:15pm to 12:30pm"
+        }
+      ],
       "agents": [
         {
           "id": "1",
@@ -316,7 +322,13 @@
           "url": "https://resize.lockedoncloud.com/lovii-w:2288-h:1168-q:100/64/f9/dc/ab/53/9b/41/49/bd/fb/83/ea/22/11/22/d4.jpg"
         }
       ],
-      "inspection_times": [],
+      "inspection_times": [
+        {
+          "start": "",
+          "end": "",
+          "text": "16-Dec-2026 05:00pm to 05:30pm"
+        }
+      ],
       "agents": [
         {
           "id": "1",
