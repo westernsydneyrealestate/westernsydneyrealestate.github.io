@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Properties for sale and rent, sold and leased — Western Sydney Real Estate, Blacktown NSW. Call 0470 529 663.">
+<title>Listings — Western Sydney Real Estate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#05A9C5;--brand-deep:#04849B;--ink:#10222B;--muted:#4E6470;--bg:#FFFFFF;--soft:#EFF7F9;--line:#DCE9ED;--card:#FFFFFF;--navy:#0B2B38;--shadow:0 18px 44px rgba(4,88,106,.14);--r:18px}
+@media (prefers-color-scheme:dark){:root{--ink:#EAF4F7;--muted:#A9C2CB;--bg:#08161C;--soft:#0C222B;--line:#1B3A45;--card:#0D242E;--navy:#05141A;--shadow:0 18px 44px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Public Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--brand-deep)}
+h1,h2,h3{font-family:"Archivo",sans-serif;line-height:1.12;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;min-height:68px}
+.logo{text-decoration:none;color:var(--ink);line-height:1.05}
+.logo b{font-family:"Archivo",sans-serif;font-size:1.18rem;font-weight:800;display:block}
+.logo b span{color:var(--brand)}
+.logo small{letter-spacing:.34em;font-size:.62rem;font-weight:700;color:var(--muted)}
+.nav-links{margin-left:auto;display:flex;gap:4px;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:10px}
+.nav-links a:hover{background:var(--soft)}
+@media(max-width:820px){.nav-links a:not(.btn){display:none}.logo b{font-size:.98rem;white-space:nowrap}}
+.btn{display:inline-flex;align-items:center;background:var(--brand);color:#fff!important;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:999px}
+.btn:hover{background:var(--brand-deep)}
+section{padding:56px 0 72px}
+.eyebrow{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-deep);margin-bottom:10px}
+h1{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:800}
+.sub{color:var(--muted);margin:10px 0 0}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 30px}
+.filters button{font:inherit;font-weight:700;padding:10px 20px;border-radius:999px;border:2px solid var(--brand);background:transparent;color:var(--brand-deep);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--brand);color:#fff}
+.listings{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media(max-width:860px){.listings{grid-template-columns:1fr}}
+.listing{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.listing[hidden]{display:none}
+.ph{position:relative;aspect-ratio:3/2;background:var(--soft)}
+.ph>img{width:100%;height:100%;object-fit:cover;display:block}
+.noimg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--brand-deep);font-family:"Archivo",sans-serif;font-weight:800}
+.badge{position:absolute;top:14px;left:14px;background:var(--brand);color:#fff;font-family:"Archivo",sans-serif;font-weight:800;font-size:.82rem;letter-spacing:.08em;padding:7px 13px;border-radius:999px}
+.badge.rent{background:var(--navy)}
+.badge.done{background:var(--brand-deep)}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.price{font-family:"Archivo",sans-serif;font-size:1.55rem;font-weight:800;color:var(--brand-deep)}
+.price small{font-size:.95rem;font-weight:600;color:var(--muted)}
+.listing h3{font-size:1.22rem;font-weight:700}
+.headline{font-weight:600;margin:0}
+.specs{color:var(--muted);font-weight:600;margin:0}
+.desc{color:var(--muted);margin:0}
+.inspect{margin:0;font-weight:600;color:var(--brand-deep)}
+.agent{margin:auto 0 0;color:var(--muted);font-size:.95rem}
+.empty{color:var(--muted);font-size:1.05rem}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="/"><b>Western Sydney <span>Real Estate</span></b><small>BLACKTOWN · NSW</small></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/listings.html">Listings</a><a href="/#results">Results</a><a href="/#services">Sell · Lease · Manage</a><a href="/#about">About</a><a href="/#contact">Contact</a>
+    <a class="btn" href="tel:+61470529663">Call 0470 529 663</a>
+  </nav>
+</div></header>
+<section><div class="wrap">
+  <span class="eyebrow">Listings</span>
+  <h1>Properties for sale &amp; rent</h1>
+  <p class="sub">Current listings plus recent sold and leased results across Western Sydney. Updated 16 Dec 2026.</p>
+  <div class="filters" role="group" aria-label="Filter listings">
+    <button data-filter="all" aria-pressed="true">All</button>
+    <button data-filter="sale" aria-pressed="false">For Sale</button>
+    <button data-filter="rent" aria-pressed="false">For Rent</button>
+    <button data-filter="sold" aria-pressed="false">Sold</button>
+    <button data-filter="leased" aria-pressed="false">Leased</button>
+  </div>
+  <div class="listings">
+<article class="listing" data-bucket="sale" data-suburb="blacktown">
+  <div class="ph"><img src="https://resize.lockedoncloud.com/lovii-w:717-h:530-q:100/32/c3/3a/32/b2/74/42/af/a3/e5/1b/a4/a9/f0/20/08.jpg" alt="1404/5 Second Avenue, Blacktown NSW 2148" loading="lazy"><span class="badge">Under Offer</span></div>
+  <div class="body">
+    <div class="price">UNDER OFFER</div>
+    <h3>1404/5 Second Avenue, Blacktown NSW 2148</h3>
+    <p class="headline">Great Family Home | Convinence &amp; Comfort</p>
+    <p class="specs">2 Bed · 2 Bath · 1 Car</p>
+    <p class="desc">Joe Liu &amp; Dany Zora from Western Sydney RE, are proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catho…</p>
+    
+    <p class="agent">Joe (Yunxue) Liu · 0470 529 663</p>
+  </div>
+</article>
+<article class="listing" data-bucket="sale" data-suburb="rosebery">
+  <div class="ph"><img src="https://resize.lockedoncloud.com/lovii-w:1264-h:841-q:100/58/6f/cb/f4/49/e6/48/15/be/d1/5d/4c/e9/43/7a/88.jpg" alt="219/25 Rothschild Avenue, Rosebery NSW 2018" loading="lazy"><span class="badge">For Sale</span></div>
+  <div class="body">
+    <div class="price">New to the Market</div>
+    <h3>219/25 Rothschild Avenue, Rosebery NSW 2018</h3>
+    <p class="headline">New To The Market</p>
+    <p class="specs">2 Bed · 2 Bath · 1 Car · 115 m² land</p>
+    <p class="desc">Showcase this contemporary living in the heart of Rosebery, this stylish two-bedroom apartment, ideally positioned just moments from parks, transport, and vibrant local amenities. Thoughtfully designed with a perfect…</p>
+    
+    <p class="agent">Joe (Yunxue) Liu · 0470 529 663</p>
+  </div>
+</article>
+<article class="listing" data-bucket="rent" data-suburb="blacktown">
+  <div class="ph"><img src="https://resize.lockedoncloud.com/lovii-w:1310-h:736-q:100/c0/f3/5e/94/9c/2e/43/f6/8f/23/34/be/41/28/3f/32.jpeg" alt="201/3 Balmoral Street, Blacktown NSW 2148" loading="lazy"><span class="badge rent">For Rent</span></div>
+  <div class="body">
+    <div class="price">$690<small>/week</small></div>
+    <h3>201/3 Balmoral Street, Blacktown NSW 2148</h3>
+    <p class="headline">Location Location Location!</p>
+    <p class="specs">2 Bed · 2 Bath · 1 Car</p>
+    <p class="desc">Western Sydney RE is proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catholic College, It features qu…</p>
+    
+    <p class="agent">Joe (Yunxue) Liu · 0470 529 663</p>
+  </div>
+</article>
+<article class="listing" data-bucket="rent" data-suburb="blacktown">
+  <div class="ph"><img src="https://resize.lockedoncloud.com/lovii-w:800-h:484-q:100/03/05/13/f6/56/fb/43/40/8d/93/db/5e/28/f6/7b/79.jpg" alt="44/17 Third Avenue, Blacktown NSW 2148" loading="lazy"><span class="badge rent">For Rent</span></div>
+  <div class="body">
+    <div class="price">$550<small>/week</small></div>
+    <h3>44/17 Third Avenue, Blacktown NSW 2148</h3>
+    <p class="headline">READY NOW</p>
+    <p class="specs">2 Bed · 1 Bath · 1 Car</p>
+    <p class="desc">Western Sydney RE is proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catholic College, It features qu…</p>
+    
+    <p class="agent">Joe (Yunxue) Liu · 0470 529 663</p>
+  </div>
+</article>
+<article class="listing" data-bucket="rent" data-suburb="blacktown">
+  <div class="ph"><img src="https://resize.lockedoncloud.com/lovii-w:791-h:497-q:100/31/3c/77/17/d6/12/4a/15/8c/47/e4/a1/db/62/67/e8.jpg" alt="702/1 Boys Avenue, Blacktown NSW 2148" loading="lazy"><span class="badge rent">For Rent</span></div>
+  <div class="body">
+    <div class="price">$670<small>/week</small></div>
+    <h3>702/1 Boys Avenue, Blacktown NSW 2148</h3>
+    <p class="headline">Location Location Location!</p>
+    <p class="specs">2 Bed · 2 Bath · 1 Car</p>
+    <p class="desc">Western Sydney RE is proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catholic College, It features qu…</p>
+    
+    <p class="agent">Joe (Yunxue) Liu · 0470 529 663</p>
+  </div>
+</article>
+<article class="listing" data-bucket="rent" data-suburb="rouse hill">
+  <div class="ph"><img src="https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/a8/fd/90/7b/70/43/4a/d5/b2/8f/26/8c/2b/be/35/1b.JPG" alt="17 Wallaston Street, Rouse Hill NSW 2155" loading="lazy"><span class="badge rent">For Rent</span></div>
+  <div class="body">
+    <div class="price">$780<small>/week</small></div>
+    <h3>17 Wallaston Street, Rouse Hill NSW 2155</h3>
+    <p class="headline">Great Family Home</p>
+    <p class="specs">4 Bed · 2 Bath · 1 Car</p>
+    <p class="desc">Western Sydney RE proudly presents to you this NEAR NEW four bedroom family home * Four great size bedrooms, with built ins * Master bedroom with En-suite * Gas cooking kitchen * Dishwasher * Ducted Air conditioning *…</p>
+    
+    <p class="agent">Joe (Yunxue) Liu · 0470 529 663</p>
+  </div>
+</article>
+<article class="listing" data-bucket="rent" data-suburb="schofields">
+  <div class="ph"><img src="https://resize.lockedoncloud.com/lovii-w:800-h:600-q:100/00/86/31/1c/3a/79/4a/b0/99/d7/e8/1e/7c/f1/2b/3d.jpg" alt="36 Grima Street, Schofields NSW 2762" loading="lazy"><span class="badge rent">For Rent</span></div>
+  <div class="body">
+    <div class="price">$780<small>/week</small></div>
+    <h3>36 Grima Street, Schofields NSW 2762</h3>
+    <p class="headline">Short Walk to Schofields Station</p>
+    <p class="specs">4 Bed · 2 Bath · 2 Car</p>
+    <p class="desc">Western Sydney RE presents this great family home with so many features: - Solar Panels - Pergola with fan - Four generously sized bedrooms - Master with ensuite - Built in wardrobes - Spacious open plan living and di…</p>
+    
+    <p class="agent">Joe (Yunxue) Liu · 0470 529 663</p>
+  </div>
+</article>
+  </div>
+  <p class="empty" id="empty" hidden>No listings in this category right now — call Joe on 0470 529 663.</p>
+</div></section>
+<footer><div class="wrap"><b>Western Sydney Real Estate</b> · Yunxue (Joe) Liu, Director · <a href="tel:+61470529663">0470 529 663</a> · <a href="mailto:joe@westernsydneyre.com">joe@westernsydneyre.com</a><br>Level 4, WOTSO, Westpoint, 17 Patrick St, Blacktown NSW 2148 · PO Box 8333, Blacktown NSW 2148</div></footer>
+<script>
+const buttons=document.querySelectorAll('.filters button');
+const cards=document.querySelectorAll('.listing');
+const empty=document.getElementById('empty');
+function apply(filter){
+  let visible=0;
+  cards.forEach(c=>{const show=filter==='all'||c.dataset.bucket===filter;c.hidden=!show;if(show)visible++;});
+  empty.hidden=visible>0;
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));
+}
+buttons.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.filter)));
+const initial=new URLSearchParams(location.search).get('filter');
+if(initial&&[...buttons].some(b=>b.dataset.filter===initial))apply(initial);
+</script>
+</body>
+</html>

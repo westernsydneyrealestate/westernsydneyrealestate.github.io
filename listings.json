@@ -1,0 +1,750 @@
+{
+  "generated_at": "2026-12-16T02:47:19+00:00",
+  "count": 7,
+  "listings": [
+    {
+      "unique_id": "6acd8d0f-bb32-4284-888d-5f2e7df6bb96",
+      "type": "residential",
+      "status": "current",
+      "bucket": "sale",
+      "category": "Apartment",
+      "headline": "Great Family Home | Convinence & Comfort",
+      "description": "Joe Liu & Dany Zora from Western Sydney RE, are proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catholic College\n\nIt features quality inclusions, contemporary design, providing an abundance of natural light and open planned living areas, with stunning City view from roof top.\n\n* North facing\n* Great size 2 bedroom 2 bath 1 Car space\n* Master with ensuite\n* Modern kitchen with stainless steel appliances\n* Open plan living and dining\n* Gas cooking\n* Caesarstone stone bench top\n* Air-conditioning\n* Lift access to car park\n* 1 car space\n* Storage\n* Stunning Roof top\n* Kids play area\n* Currently tenanted at $670/week, lease to expire Nov 2026\n\n\n\n\n**Western Sydney RE gives notice that all information whether written or given orally, is given without responsibility; All information has been gathered from sources we consider to be reliable however we cannot guarantee or give any warranty to the information provided. Interested parties must solely rely upon their own enquiries.",
+      "address": {
+        "display": true,
+        "sub_number": "1404",
+        "lot_number": "",
+        "street_number": "5",
+        "street": "Second Avenue",
+        "suburb": "Blacktown",
+        "state": "NSW",
+        "postcode": "2148",
+        "country": "AUSTRALIA",
+        "street_line": "1404/5 Second Avenue",
+        "full": "1404/5 Second Avenue, Blacktown NSW 2148"
+      },
+      "price": 400000,
+      "price_view": "UNDER OFFER",
+      "rent": null,
+      "rent_period": "weekly",
+      "bond": null,
+      "date_available": "",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "car_spaces": 1,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:717-h:530-q:100/32/c3/3a/32/b2/74/42/af/a3/e5/1b/a4/a9/f0/20/08.jpg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:484-q:100/50/20/6a/72/ab/80/4b/17/95/f3/9b/5a/ee/f3/67/c8.jpg"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:491-q:100/55/4c/bb/b1/69/08/4e/c3/83/de/49/dc/1f/45/a0/74.jpg"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:482-q:100/1d/3e/41/19/09/4c/4f/7d/bb/ca/77/33/cc/fa/ad/1f.jpg"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2562-q:100/db/06/e5/41/3a/38/40/21/ba/13/16/1f/6c/e4/8b/e9.jpg"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2560-q:100/0f/59/36/57/c3/97/4c/59/91/42/d1/cd/9c/7a/a4/fa.jpg"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:494-q:100/14/74/a3/6d/79/54/4a/68/94/5e/f2/49/11/8d/73/12.jpg"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:491-q:100/d8/21/fc/10/f1/87/44/d6/93/36/07/44/f0/20/db/a6.jpg"
+        },
+        {
+          "id": "h",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2560-q:100/bd/e0/b7/e3/3a/e2/45/db/b7/69/57/57/75/88/e4/0d.jpg"
+        }
+      ],
+      "floorplans": [
+        {
+          "id": "1",
+          "url": "https://resize.lockedoncloud.com/lovii-w:825-h:749-q:100/c0/6d/a4/45/c3/42/46/7c/9e/58/e6/41/e4/8f/eb/56.jpg"
+        }
+      ],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "Dany Zora",
+          "email": "dany@westernsydneyre.com",
+          "phones": {
+            "mobile": "0410770070"
+          },
+          "mobile": "0410770070"
+        }
+      ],
+      "mod_time": "2026-12-16-13:32:21"
+    },
+    {
+      "unique_id": "6aa21cbf-3734-407d-9ee0-e1337faeb3d2",
+      "type": "residential",
+      "status": "current",
+      "bucket": "sale",
+      "category": "Apartment",
+      "headline": "New To The Market",
+      "description": "Showcase this contemporary living in the heart of Rosebery, this stylish two-bedroom apartment, ideally positioned just moments from parks, transport, and vibrant local amenities.\n\nThoughtfully designed with a perfect & practical layout, stunning sun-drenched living, dining & all bedrooms\n\nKey Features:\n\n* Street front with excellent view\n* Third floor position with NORTH facing\n* Dedicated dining & living area\n* Built-in wardrobes in both bedrooms\n* Master bedroom with ensuite and bathtub\n* Gourmet gas kitchen, SMEG appliances,  island bench\n* Designer bathroom with frameless shower and modern finishes\n* Internal laundry with ample storage\n* Ducted air-conditioning\n* Currently leased at $1230/week, lease to expire Dec 2026\n\nFacilities:\n\nIndoor swimming pool, spa, sauna and gym\nSecure MERITION building with on-site manager\n\nRates: \n* Estimated strata $1875/quarter approx\n* Estimated council $336/quarter approx\n* Estimated water $270/quarter approx\n\n\n\n\nDisclaimer: Photos advertised may be virtually staged to represent what the home could look like, therefore when viewed in person, appearance may differ. All information contained herein is provided by third party sources, Western Sydney Real Estate can not guarantee its accuracy. Any person using this information should rely on their own inquiries.",
+      "address": {
+        "display": true,
+        "sub_number": "219",
+        "lot_number": "",
+        "street_number": "25",
+        "street": "Rothschild Avenue",
+        "suburb": "Rosebery",
+        "state": "NSW",
+        "postcode": "2018",
+        "country": "AUSTRALIA",
+        "street_line": "219/25 Rothschild Avenue",
+        "full": "219/25 Rothschild Avenue, Rosebery NSW 2018"
+      },
+      "price": 1000000,
+      "price_view": "New to the Market",
+      "rent": null,
+      "rent_period": "weekly",
+      "bond": null,
+      "date_available": "",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "car_spaces": 1,
+      "land_area": "115",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:841-q:100/58/6f/cb/f4/49/e6/48/15/be/d1/5d/4c/e9/43/7a/88.jpg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3000-h:2000-q:100/68/db/c7/37/dc/7c/48/9c/ac/91/98/7c/34/0f/fc/49.jpg"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:2997-h:1998-q:100/38/c6/ac/d4/8d/21/4e/22/b8/6c/4d/c0/fa/7e/f8/81.jpg"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/69/f4/4b/65/c1/59/42/52/86/bb/8a/5a/37/69/bd/09.jpg"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/14/aa/3e/b0/0c/33/4d/cd/8f/3e/f5/68/c9/73/8a/9b.jpg"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/2a/da/ce/fc/47/02/43/d5/95/2b/73/a9/14/35/67/ad.jpg"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:848-q:100/1e/ce/0f/5d/c3/91/4d/39/9b/69/4d/7b/e8/52/af/dd.jpg"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/6e/fe/a0/c0/ac/7f/49/ee/a5/08/d9/bd/8b/fb/31/33.jpg"
+        },
+        {
+          "id": "h",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/51/b6/50/d4/6f/1b/4b/8c/bb/6c/4a/78/9c/c6/37/25.jpg"
+        },
+        {
+          "id": "i",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:841-q:100/d5/95/6c/cf/5e/0e/48/97/9d/4e/e9/97/fa/71/6e/51.jpg"
+        },
+        {
+          "id": "j",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/b9/b4/b6/1b/f3/a0/46/8a/be/1c/26/85/27/30/25/77.png"
+        },
+        {
+          "id": "k",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/eb/45/73/50/9a/a3/46/3d/a1/5e/ca/cb/27/5b/a6/68.png"
+        },
+        {
+          "id": "l",
+          "url": "https://resize.lockedoncloud.com/lovii-w:2996-h:1998-q:100/d7/dc/d3/1f/db/1c/4a/9b/a7/c1/ff/c6/1c/9b/bd/6b.jpg"
+        },
+        {
+          "id": "n",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/99/26/c5/dd/c5/12/49/04/ad/77/78/e5/77/da/aa/6a.png"
+        },
+        {
+          "id": "o",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/dd/6a/80/5d/d9/85/47/94/82/6c/e4/cd/10/6c/fe/c2.png"
+        },
+        {
+          "id": "p",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/25/d6/b2/f5/d9/93/44/41/82/45/a4/80/50/3a/b1/bf.png"
+        },
+        {
+          "id": "q",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/99/6a/ea/7b/f1/ea/4d/dc/a4/3b/6d/5e/a4/a2/1d/7a.png"
+        }
+      ],
+      "floorplans": [
+        {
+          "id": "1",
+          "url": "https://resize.lockedoncloud.com/lovii-w:2000-h:1414-q:100/85/d9/25/e0/4a/0a/42/b6/9b/2d/e2/8b/57/d7/54/c1.jpg"
+        }
+      ],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-13:32:52"
+    },
+    {
+      "unique_id": "6b065840-db22-4e9c-a9c0-42f144a7552e",
+      "type": "rental",
+      "status": "current",
+      "bucket": "rent",
+      "category": "Apartment",
+      "headline": "Location Location Location!",
+      "description": "Western Sydney RE is proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catholic College,\n\nIt features quality inclusions, contemporary design, providing an abundance of natural light and open planned living areas, with stunning view.\n\n* Level 2\n* North west facing\n* Huge balcony with stunning view\n* Great size two bedrooms\n* Master with ensuite\n* Built-ins\n* Modern gas kitchen with stainless steel appliances\n* Open plan living and dining\n* Caesarstone stone bench top\n* Split Air-conditioning\n* 1 car space & Storage cage\n* Secure underground parking\n\n\nPLESE APPLY ONLINE AFTER INSPECTION\n\n\nDisclaimer: Photos advertised may be virtually staged to represent what the home could look like, therefore when viewed in person, appearance may differ. All information contained herein is provided by third party sources, Western Sydney Real Estate can not guarantee its accuracy. Any person using this information should rely on their own inquiries.",
+      "address": {
+        "display": true,
+        "sub_number": "201",
+        "lot_number": "",
+        "street_number": "3",
+        "street": "Balmoral Street",
+        "suburb": "Blacktown",
+        "state": "NSW",
+        "postcode": "2148",
+        "country": "AUSTRALIA",
+        "street_line": "201/3 Balmoral Street",
+        "full": "201/3 Balmoral Street, Blacktown NSW 2148"
+      },
+      "price": null,
+      "price_view": "690",
+      "rent": 690,
+      "rent_period": "week",
+      "bond": 2760,
+      "date_available": "2026-11-25",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "car_spaces": 1,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1310-h:736-q:100/c0/f3/5e/94/9c/2e/43/f6/8f/23/34/be/41/28/3f/32.jpeg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:517-q:100/76/6f/7b/bf/92/98/4e/19/b6/41/6c/e4/aa/f9/6a/87.jpg"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1310-h:736-q:100/f2/b9/53/c6/17/93/41/4f/b7/38/c8/88/b9/be/8a/c0.jpeg"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1310-h:736-q:100/50/af/2e/ea/b8/8e/47/ab/a9/e3/d6/cb/b1/f7/7b/d9.jpeg"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1310-h:736-q:100/ac/3e/3c/f1/0e/cc/4e/18/8b/98/6c/90/fd/cc/e8/a0.jpeg"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1310-h:736-q:100/2c/6f/b6/57/10/57/4e/1e/bc/37/80/4c/6b/c0/ce/06.jpeg"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1310-h:736-q:100/ea/cd/41/75/21/b4/41/56/8d/83/5c/3b/dd/6e/b1/0f.jpeg"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1344-h:756-q:100/88/d7/83/f0/be/d7/47/f2/95/6e/e0/e8/01/bf/17/ef.jpeg"
+        },
+        {
+          "id": "h",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:536-q:100/47/50/7f/82/44/32/4a/aa/82/6a/6f/33/29/21/49/49.jpg"
+        },
+        {
+          "id": "i",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:539-q:100/7d/fd/d0/fe/99/32/42/f2/9f/5f/bd/7f/64/08/02/24.jpg"
+        }
+      ],
+      "floorplans": [
+        {
+          "id": "1",
+          "url": "https://resize.lockedoncloud.com/lovii-w:2288-h:1168-q:100/64/f9/dc/ab/53/9b/41/49/bd/fb/83/ea/22/11/22/d4.jpg"
+        }
+      ],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-13:33:25"
+    },
+    {
+      "unique_id": "6b0653cc-bd9d-4d35-8921-96883c042497",
+      "type": "rental",
+      "status": "current",
+      "bucket": "rent",
+      "category": "Unit",
+      "headline": "READY NOW",
+      "description": "Western Sydney RE is proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catholic College,\n\nIt features quality inclusions, contemporary design, providing an abundance of natural light and open planned living areas, with stunning view.\n\n* Level 4\n* East facing\n* Massive two bedroom\n* Built-ins\n* Modern gas kitchen with stainless steel appliances\n* Near New SMEG Dishwasher\n* Spacious open plan living and dining\n* Near new Daikin Air-conditioning\n* Near new floorboards throughout\n* NBN available \n* 1 car space & Storage cage\n* Secure underground parking\n* Lift access\n\nPLESE APPLY ONLINE AFTER INSPECTION\n\n\nDisclaimer: Photos advertised may be virtually staged to represent what the home could look like, therefore when viewed in person, appearance may differ. All information contained herein is provided by third party sources, Western Sydney Real Estate can not guarantee its accuracy. Any person using this information should rely on their own inquiries.",
+      "address": {
+        "display": true,
+        "sub_number": "44",
+        "lot_number": "",
+        "street_number": "17",
+        "street": "Third Avenue",
+        "suburb": "Blacktown",
+        "state": "NSW",
+        "postcode": "2148",
+        "country": "AUSTRALIA",
+        "street_line": "44/17 Third Avenue",
+        "full": "44/17 Third Avenue, Blacktown NSW 2148"
+      },
+      "price": null,
+      "price_view": "550",
+      "rent": 550,
+      "rent_period": "week",
+      "bond": 2200,
+      "date_available": "2026-11-25",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "car_spaces": 1,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:484-q:100/03/05/13/f6/56/fb/43/40/8d/93/db/5e/28/f6/7b/79.jpg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1311-h:800-q:100/68/f8/ef/a4/9e/40/4b/04/be/b8/4f/e0/79/95/7f/3e.JPG"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1312-h:810-q:100/98/8e/cd/a9/1d/59/4a/f2/97/45/df/cc/57/a1/f2/d7.JPG"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:488-q:100/71/5a/95/8c/48/a3/49/4d/8c/bd/60/9e/de/a9/3d/8a.jpg"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1311-h:800-q:100/7a/bc/90/06/1e/9e/40/45/b4/ea/3b/b2/88/cd/7c/0a.JPG"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:494-q:100/4f/04/27/ed/7c/ad/41/77/a3/fb/5a/a2/6b/57/54/17.jpg"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:488-q:100/66/67/45/86/08/14/4a/97/92/24/da/8f/58/66/9f/d2.jpg"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:600-q:100/a9/fc/99/15/b4/50/42/6b/9e/16/5c/a1/db/e4/61/d7.jpg"
+        }
+      ],
+      "floorplans": [
+        {
+          "id": "1",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1067-h:499-q:100/65/cb/a3/5d/18/76/4b/57/8f/83/e0/ee/14/38/10/9e.png"
+        }
+      ],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-13:33:53"
+    },
+    {
+      "unique_id": "6af5456e-5ab7-4b57-94b7-ea649ce8219b",
+      "type": "rental",
+      "status": "current",
+      "bucket": "rent",
+      "category": "Apartment",
+      "headline": "Location Location Location!",
+      "description": "Western Sydney RE is proud to present this luxury apartment, situated in the heart of Blacktown CBD, close to local shops, schools, hospitals, parks and major transport, and Australian Catholic College,\n\nIt features quality inclusions, contemporary design, providing an abundance of natural light and open planned living areas, with stunning view.\n\n* Level 7\n* Great size two bedroom \n* Built-ins \n* Modern gas kitchen with stainless steel appliances\n* Dishwasher\n* Open plan living and dining\n* Caesarstone stone bench top\n* Air-conditioning\n* 1 car space & Storage cage\n* Secure underground parking\n\n\nPLESE APPLY ONLINE AFTER INSPECTION\n\n\nDisclaimer: Photos advertised may be virtually staged to represent what the home could look like, therefore when viewed in person, appearance may differ. All information contained herein is provided by third party sources, Western Sydney Real Estate can not guarantee its accuracy. Any person using this information should rely on their own inquiries.",
+      "address": {
+        "display": true,
+        "sub_number": "702",
+        "lot_number": "",
+        "street_number": "1",
+        "street": "Boys Avenue",
+        "suburb": "Blacktown",
+        "state": "NSW",
+        "postcode": "2148",
+        "country": "AUSTRALIA",
+        "street_line": "702/1 Boys Avenue",
+        "full": "702/1 Boys Avenue, Blacktown NSW 2148"
+      },
+      "price": null,
+      "price_view": "670",
+      "rent": 670,
+      "rent_period": "week",
+      "bond": 2680,
+      "date_available": "2026-12-03",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "car_spaces": 1,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:791-h:497-q:100/31/3c/77/17/d6/12/4a/15/8c/47/e4/a1/db/62/67/e8.jpg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:488-q:100/0a/44/12/b6/5d/27/46/85/bb/7d/07/ad/e1/1e/a0/fb.jpg"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:500-q:100/ad/d0/57/89/b4/c1/46/11/96/1a/5d/0e/94/e4/ea/ae.jpg"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:463-q:100/0f/85/58/23/0e/0d/45/cf/84/0f/20/7e/54/2e/75/02.jpg"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:468-q:100/dc/bb/5f/84/eb/2d/4e/85/8a/22/e5/57/46/00/89/d4.jpg"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:475-q:100/6c/d0/19/48/f4/ee/4d/ce/ae/a9/f7/05/4e/c4/6f/bb.jpg"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:462-q:100/b3/84/00/e2/bd/5f/4a/60/bb/e9/7f/4b/f9/ef/5e/36.jpg"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:500-q:100/e1/16/6f/f9/28/12/4e/fb/b8/ce/12/81/35/67/03/7b.jpg"
+        },
+        {
+          "id": "h",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:566-q:100/b0/ec/3e/a2/83/e4/4d/b3/8f/d8/33/3d/b1/b3/17/f4.jpg"
+        }
+      ],
+      "floorplans": [],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-13:34:26"
+    },
+    {
+      "unique_id": "681822d3-15d9-40d6-80dc-3425eeb67379",
+      "type": "rental",
+      "status": "current",
+      "bucket": "rent",
+      "category": "House",
+      "headline": "Great Family Home",
+      "description": "Western Sydney RE proudly presents to you this NEAR NEW four bedroom family home\n\n* Four great size bedrooms, with built ins\n* Master bedroom with En-suite\n* Gas cooking kitchen\n* Dishwasher\n* Ducted Air conditioning\n* 2 bathrooms\n* Separate living\n* Separate dining\n* Remote Garage with internal access\n* Low maintenance yard.\n* NBN available\n* Short walk to Metro \n* Short drive to shopping centre\n\n\nHOW CAN I APPLY?\nApply online on www.realestate.com.au, after inspection, any applicant over the age of 18 needs to apply.\n\n\nDisclaimer: Care & precaution has been taken to establish the accuracy of the information provided. Tenants are advised to make their own enquiries as to the accuracy of the information provided.",
+      "address": {
+        "display": true,
+        "sub_number": "",
+        "lot_number": "",
+        "street_number": "17",
+        "street": "Wallaston Street",
+        "suburb": "Rouse Hill",
+        "state": "NSW",
+        "postcode": "2155",
+        "country": "AUSTRALIA",
+        "street_line": "17 Wallaston Street",
+        "full": "17 Wallaston Street, Rouse Hill NSW 2155"
+      },
+      "price": null,
+      "price_view": "$780",
+      "rent": 780,
+      "rent_period": "week",
+      "bond": 3120,
+      "date_available": "2026-11-19",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "car_spaces": 1,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/a8/fd/90/7b/70/43/4a/d5/b2/8f/26/8c/2b/be/35/1b.JPG"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/65/8e/c2/c8/72/8d/4f/80/98/4a/e1/13/ca/ff/cf/5b.JPG"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/21/6e/09/e6/fc/4c/4e/01/84/68/0b/30/d3/c7/58/e5.JPG"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/cd/fe/c7/6c/d2/27/4c/d8/bc/19/d5/1b/10/81/9c/a5.JPG"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/1c/f3/d1/ef/03/2c/48/85/a4/67/6f/26/de/68/d6/69.JPG"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/a3/0d/e1/bc/99/65/42/74/90/65/e7/c7/ad/90/97/0a.JPG"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/ef/5f/0c/4c/e1/8f/40/6b/86/e0/55/b4/fd/69/13/d8.JPG"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/2d/b0/ca/26/79/1f/44/ce/a7/ee/c4/e9/f8/46/ab/54.JPG"
+        },
+        {
+          "id": "h",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/9b/16/12/70/49/53/4f/24/b0/5f/a1/00/ae/9c/e8/7e.JPG"
+        },
+        {
+          "id": "i",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/cc/14/63/e7/82/94/46/59/8f/f4/69/d2/b6/fb/90/78.JPG"
+        },
+        {
+          "id": "j",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/35/41/0d/ba/a6/1a/4a/a6/91/31/f2/8f/52/f7/fa/25.JPG"
+        },
+        {
+          "id": "k",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/c0/fb/0e/b4/b2/c3/4d/67/80/3a/64/0a/b8/18/31/2f.JPG"
+        },
+        {
+          "id": "l",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2880-q:100/af/63/9b/c0/c5/a8/47/3a/8a/3b/d9/1a/f3/3e/38/99.JPG"
+        }
+      ],
+      "floorplans": [],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-13:34:46"
+    },
+    {
+      "unique_id": "6adc45a1-a08a-4f62-96c9-431b7e715399",
+      "type": "rental",
+      "status": "current",
+      "bucket": "rent",
+      "category": "Townhouse",
+      "headline": "Short Walk to Schofields Station",
+      "description": "Western Sydney RE presents this great family home with so many features:\n\n- Solar Panels\n- Pergola with fan\n- Four generously sized bedrooms\n- Master with ensuite \n- Built in wardrobes\n- Spacious open plan living and dining area\n- Modern gas kitchen\n- Private rear porch ideal for outdoor entertaining\n- Stylish main bathroom with shower & bath\n- Plenty of natural sunlight throughout the day\n- Ducted air conditioning\n- Low maintenance front and back yard\n- Internal laundry\n- Single remote garage , & car space, off street parking\n\nHighlights:\n\n-  Approx 15 minute walk to Schofields Train Station\n- Approx 3 Minute drive to Schofields Train Station & Schofields Shopping Village\n- Approx 6 minutes drive to Tallawong Metro Station & Tallawong Village\n- Approx 10 minutes drive to Rouse Hill Shopping Centre\n- Approx 10 mintures drive to IKEA, COSTCO\n- Approx 5 mintures drive to Stanhope Gardens\n- Close proximity to premium Schools catchment zone for family\n\nHOW CAN I INSPECT THIS PROPERTY?\nYou are welcome to the open home times posted on this page, pre-registration is not needed.\n\nHOW CAN I APPLY?\nApply online on this page after inspection, any applicant over the age of 18 needs to apply.\n\n\nDisclaimer: All information contained herein is gathered from sources we deem to be reliable. However, we cannot guarantee its accuracy and interested persons should rely on their own enquiries. Images may include virtual staging and are for illustrative purposes only.",
+      "address": {
+        "display": true,
+        "sub_number": "",
+        "lot_number": "",
+        "street_number": "36",
+        "street": "Grima Street",
+        "suburb": "Schofields",
+        "state": "NSW",
+        "postcode": "2762",
+        "country": "AUSTRALIA",
+        "street_line": "36 Grima Street",
+        "full": "36 Grima Street, Schofields NSW 2762"
+      },
+      "price": null,
+      "price_view": "780",
+      "rent": 780,
+      "rent_period": "week",
+      "bond": 3120,
+      "date_available": "2026-12-10",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 4,
+      "bathrooms": 2,
+      "car_spaces": 2,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:800-h:600-q:100/00/86/31/1c/3a/79/4a/b0/99/d7/e8/1e/7c/f1/2b/3d.jpg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/78/6a/72/1e/e0/d4/4d/55/96/8a/96/06/eb/8c/14/88.jpg"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/96/49/fc/5a/4d/ae/43/12/8b/37/9c/57/34/df/d8/13.jpg"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/48/83/35/2a/11/98/46/69/b2/da/e8/4b/f1/7f/50/42.jpg"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/d3/b4/23/16/ad/54/44/d5/b7/99/cd/0d/90/9b/75/e9.jpg"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/f1/33/86/35/2b/f4/4d/99/b1/e6/cb/fc/be/11/b5/f7.jpg"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/a7/a3/e0/6e/20/8d/4a/74/87/90/46/b9/a5/63/49/07.jpg"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/99/0c/45/4a/8f/87/4d/3f/b7/3c/a1/69/6f/b5/93/46.jpg"
+        },
+        {
+          "id": "h",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/ea/df/39/6e/8b/6d/4d/18/b9/13/4a/13/39/6c/58/31.jpg"
+        },
+        {
+          "id": "i",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/39/df/51/83/dd/7b/43/2b/a2/bf/6a/c4/8f/f4/5d/09.jpg"
+        },
+        {
+          "id": "j",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/6c/e4/5c/69/70/8f/4e/2f/ba/1b/eb/c0/9f/b5/e0/bd.jpg"
+        },
+        {
+          "id": "k",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/21/ac/ad/36/01/22/4a/b4/a6/33/3c/84/4f/1e/9d/05.jpg"
+        },
+        {
+          "id": "l",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3840-h:2160-q:100/f6/28/d0/f5/f9/42/4e/46/a4/51/de/45/e8/c8/59/3a.jpg"
+        }
+      ],
+      "floorplans": [],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-13:34:12"
+    }
+  ]
+}
