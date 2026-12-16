@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:06:06+00:00",
-  "count": 7,
+  "generated_at": "2026-12-16T03:15:02+00:00",
+  "count": 8,
   "listings": [
     {
       "unique_id": "6acd8d0f-bb32-4284-888d-5f2e7df6bb96",
@@ -238,7 +238,7 @@
           "mobile": ""
         }
       ],
-      "mod_time": "2026-12-16-13:32:52"
+      "mod_time": "2026-12-16-14:11:45"
     },
     {
       "unique_id": "6b065840-db22-4e9c-a9c0-42f144a7552e",
@@ -537,6 +537,143 @@
         }
       ],
       "mod_time": "2026-12-16-13:34:26"
+    },
+    {
+      "unique_id": "6afe2cea-1415-48a8-902b-5991927827c9",
+      "type": "rental",
+      "status": "current",
+      "bucket": "rent",
+      "category": "Apartment",
+      "headline": "FURNISHED, Modern & Convenient",
+      "description": "Showcase this contemporary living in the heart of Rosebery, this stylish two-bedroom apartment, ideally positioned just moments from parks, transport, and vibrant local amenities.\n\nThoughtfully designed with a perfect & practical layout, stunning sun-drenched living, dining & all bedrooms\n\nKey Features:\n\n* FURNISHED \n* Street front with excellent view\n* Third floor position with NORTH facing\n* Dedicated dining & living area\n* Built-in wardrobes in both bedrooms\n* Master bedroom with ensuite and bathtub\n* Gourmet gas kitchen, SMEG appliances, island bench\n* Designer bathroom with frameless shower and modern finishes\n* Internal laundry with ample storage\n* Ducted air-conditioning\n* Secure car space\n* Bus stop at front, appox 18 mins to Central\n\nFurnished with: \nFridge, dining table & chairs,  study table & chairs, \nbed & mattress, Lounge, washing machine & dryer. etc\n\n\n\n\nFacilities:\n\nIndoor swimming pool, spa, sauna and gym\nSecure MERITION building with on-site manager\n\nPLESE APPLY ONLINE AFTER INSPECTION\n\n\nDisclaimer: All information including photos contained herein is gathered from sources we consider to be reliable, however, we cannot guarantee or give any warranty to the information provided. Any interested persons are advised to make their own enquiries.",
+      "address": {
+        "display": true,
+        "sub_number": "219",
+        "lot_number": "",
+        "street_number": "25",
+        "street": "Rothschild Avenue",
+        "suburb": "Rosebery",
+        "state": "NSW",
+        "postcode": "2018",
+        "country": "AUSTRALIA",
+        "street_line": "219/25 Rothschild Avenue",
+        "full": "219/25 Rothschild Avenue, Rosebery NSW 2018"
+      },
+      "price": null,
+      "price_view": "1100",
+      "rent": 1100,
+      "rent_period": "week",
+      "bond": 4400,
+      "date_available": "2026-12-21",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "car_spaces": 1,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:841-q:100/69/b1/7c/bc/be/05/49/67/89/d6/23/30/b7/ed/d9/16.jpg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3000-h:2000-q:100/43/7e/d0/4a/ad/06/44/b3/94/04/b4/b7/1f/c2/e3/66.jpg"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/38/b1/9f/eb/95/9b/45/43/bd/22/4a/8e/07/6e/d9/e3.png"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/6c/ac/33/bc/21/76/4e/f5/8a/f1/1d/22/f4/b0/f4/ff.jpg"
+        },
+        {
+          "id": "d",
+          "url": "https://resize.lockedoncloud.com/lovii-w:2997-h:1998-q:100/ba/bb/0d/1e/78/74/45/56/b8/4e/c7/9a/9e/1c/7f/d1.jpg"
+        },
+        {
+          "id": "e",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/76/d9/2c/d7/3f/bd/4b/18/a4/8e/7d/37/16/93/fe/3f.jpg"
+        },
+        {
+          "id": "f",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/52/fa/7c/5f/3c/2e/4c/f3/94/90/78/5a/cf/77/4b/e9.jpg"
+        },
+        {
+          "id": "g",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/c0/35/ff/3e/0f/55/45/41/9b/ad/e8/43/14/c1/0f/be.jpg"
+        },
+        {
+          "id": "h",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:848-q:100/04/82/cf/60/92/1e/4a/d0/ac/2c/43/a9/32/89/72/26.jpg"
+        },
+        {
+          "id": "i",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:841-q:100/c0/4d/e5/c6/c9/5b/49/55/8d/9f/f9/4e/30/17/28/d4.jpg"
+        },
+        {
+          "id": "j",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1264-h:842-q:100/48/c4/89/a3/bf/69/4e/e0/88/e5/b7/5b/95/8d/bb/9b.jpg"
+        },
+        {
+          "id": "k",
+          "url": "https://resize.lockedoncloud.com/lovii-w:3000-h:2000-q:100/a0/c3/dd/fa/d9/20/49/86/b5/b6/05/da/f6/f9/34/ce.jpg"
+        },
+        {
+          "id": "l",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/6b/95/73/aa/01/58/4b/0f/93/71/3f/05/e3/38/58/17.png"
+        },
+        {
+          "id": "n",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/1b/c3/d0/64/20/1d/47/31/89/99/a1/6f/51/2c/98/67.png"
+        },
+        {
+          "id": "o",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/4e/d0/a7/39/a2/bd/4f/01/b9/97/03/db/02/73/5b/17.png"
+        },
+        {
+          "id": "p",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/ec/79/86/7f/01/4e/46/1b/a3/b2/75/b4/07/c9/8c/cf.png"
+        },
+        {
+          "id": "q",
+          "url": "https://resize.lockedoncloud.com/lovii-w:1920-h:1282-q:100/e9/66/cc/e2/ed/fe/40/c2/93/09/68/04/ae/17/08/71.png"
+        }
+      ],
+      "floorplans": [
+        {
+          "id": "1",
+          "url": "https://resize.lockedoncloud.com/lovii-w:2000-h:1414-q:100/05/d1/f4/d5/10/c0/47/9c/a1/e8/24/cc/c9/69/70/7c.jpg"
+        }
+      ],
+      "inspection_times": [
+        {
+          "start": "",
+          "end": "",
+          "text": "19-Dec-2026 12:00pm to 12:15pm"
+        }
+      ],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-14:12:06"
     },
     {
       "unique_id": "681822d3-15d9-40d6-80dc-3425eeb67379",
