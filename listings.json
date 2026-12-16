@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:35:01+00:00",
-  "count": 8,
+  "generated_at": "2026-12-16T03:55:01+00:00",
+  "count": 9,
   "listings": [
     {
       "unique_id": "6acd8d0f-bb32-4284-888d-5f2e7df6bb96",
@@ -239,6 +239,85 @@
         }
       ],
       "mod_time": "2026-12-16-14:32:05"
+    },
+    {
+      "unique_id": "472f1b8e-5285-491b-8286-97cf07a70425",
+      "type": "residential",
+      "status": "current",
+      "bucket": "sale",
+      "category": "Apartment",
+      "headline": "Ground Level + Huge Court Yard",
+      "description": "Western Sydney RE, presents this luxury apartment, situated in the heart of Rouse Hill, close to local shops, schools, parks and major transport, estimated to finish end of 2027. \n\n* Ground level with courtyard\n* Huge 127 SQM\n* Great size bedrooms with built-in\n* Master with ensuite, walk in robe\n* Gourmet kitchen with breakfast bar\n* Shower with bath-tub\n* Secure underground parking space\n* NBN\n\n• Very short walk to Tallawong Metro\n• Minutes away from shopping centres and Norwest business park\n\n\n**Western Sydney RE gives notice that all information given whether contained in this document or given orally, is given without responsibility; All information has been gathered from sources we consider to be reliable however we cannot guarantee or give any warranty to the information provided. Interested parties must solely rely upon their own enquiries",
+      "address": {
+        "display": false,
+        "sub_number": "",
+        "lot_number": "",
+        "street_number": "4",
+        "street": "Burrendong Crescent",
+        "suburb": "Rouse Hill",
+        "state": "NSW",
+        "postcode": "2155",
+        "country": "AUSTRALIA",
+        "street_line": "",
+        "full": "Rouse Hill NSW 2155"
+      },
+      "price": 700000,
+      "price_view": "$850,000",
+      "rent": null,
+      "rent_period": "weekly",
+      "bond": null,
+      "date_available": "",
+      "sold_price": null,
+      "sold_date": "",
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "car_spaces": 1,
+      "land_area": "",
+      "building_area": "",
+      "images": [
+        {
+          "id": "m",
+          "url": "https://resize.lockedoncloud.com/lovii-w:599-h:332-q:100/de/0e/7c/46/56/57/4a/87/9a/7d/ec/83/2d/6c/3a/36.jpg"
+        },
+        {
+          "id": "a",
+          "url": "https://resize.lockedoncloud.com/lovii-w:600-h:399-q:100/9e/94/b9/5e/05/cc/4e/e9/bf/89/cb/d0/ff/9f/03/e5.jpg"
+        },
+        {
+          "id": "b",
+          "url": "https://resize.lockedoncloud.com/lovii-w:600-h:599-q:100/62/99/3d/c0/3b/83/42/c1/92/02/89/5e/3b/c1/e6/fb.jpg"
+        },
+        {
+          "id": "c",
+          "url": "https://resize.lockedoncloud.com/lovii-w:586-h:401-q:100/65/ed/5b/a4/32/85/48/b8/b7/60/df/6b/90/f0/4d/8d.jpg"
+        }
+      ],
+      "floorplans": [
+        {
+          "id": "1",
+          "url": "https://resize.lockedoncloud.com/lovii-w:932-h:906-q:100/c0/63/42/94/1f/f1/47/b2/92/88/64/81/6e/b5/1d/6a.jpg"
+        }
+      ],
+      "inspection_times": [],
+      "agents": [
+        {
+          "id": "1",
+          "name": "Joe (Yunxue) Liu",
+          "email": "joe@westernsydneyre.com",
+          "phones": {
+            "mobile": "0470529663"
+          },
+          "mobile": "0470529663"
+        },
+        {
+          "id": "2",
+          "name": "",
+          "email": "",
+          "phones": {},
+          "mobile": ""
+        }
+      ],
+      "mod_time": "2026-12-16-14:50:36"
     },
     {
       "unique_id": "6b065840-db22-4e9c-a9c0-42f144a7552e",
