@@ -121,7 +121,7 @@
   }
 
   function showContact() {
-    bot('Joe Liu: ' + JOE_PHONE + '\nDany Zora: ' + DANY_PHONE + '\nEmail: ' + EMAIL + '\nOffice: Level 4, WOTSO, Westpoint, 17 Patrick St, Blacktown NSW 2148', [
+    bot('Joe (Yunxue) Liu: ' + JOE_PHONE + '\nDany Zora: ' + DANY_PHONE + '\nEmail: ' + EMAIL + '\nOffice: Level 4, WOTSO, Westpoint, 17 Patrick St, Blacktown NSW 2148', [
       { label: 'Call Joe', href: JOE_PHONE_LINK },
       { label: 'Call Dany', href: DANY_PHONE_LINK },
       { label: 'Email us', href: 'mailto:' + EMAIL },
