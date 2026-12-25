@@ -98,5 +98,5 @@ function galleryNav(b,d){var t=b.parentElement.querySelector('.gallery-track');i
 function loadGallery(g){if(g.dataset.loaded)return;g.dataset.loaded='1';var id=g.dataset.lockedon;if(!id)return;var track=g.querySelector('.gallery-track'),count=g.querySelector('.gallery-count'),alt=g.dataset.alt||'',n=2;function done(){var total=track.querySelectorAll('img').length;if(count)count.textContent=total+(total===1?' photo':' photos')}function next(){if(n>60){done();return}var im=new Image();im.onload=function(){im.alt=alt+' photo '+n;track.appendChild(im);n++;next()};im.onerror=done;im.src='https://www.homely.com.au/img-variant/l-LockedOn-'+id+'-'+n+'.jpg?named-transform=webDefaultTransform'}next()}
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){loadGallery(e.target);io.unobserve(e.target)}})},{rootMargin:'800px'});document.querySelectorAll('.listing-gallery').forEach(function(g){io.observe(g)})}else{document.querySelectorAll('.listing-gallery').forEach(loadGallery)}
 </script>
-</body>
+<script src="assistant.js" defer></script></body>
 </html>
