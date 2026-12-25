@@ -1,6 +1,6 @@
 /* Western Sydney Real Estate virtual assistant.
-   Rule-based website helper: no tracking, no external services, and no
-   details leave the visitor's browser until they choose to send an email. */
+   Rule-based website helper: no tracking. Enquiries are emailed to Joe
+   via FormSubmit when the visitor taps send, with an email-app fallback. */
 (function () {
   'use strict';
   if (window.__wsreAssistantLoaded) return;
@@ -53,7 +53,7 @@
         '<input id="wsre-assistant-input" type="text" autocomplete="off" placeholder="Type your message…">' +
         '<button id="wsre-assistant-send" type="submit">Send</button>' +
       '</form>' +
-      '<div class="wsre-note">This assistant prepares your enquiry. Nothing is sent until you choose email or call.</div>' +
+      '<div class="wsre-note">This assistant prepares your enquiry. Your enquiry is emailed to Joe when you tap send.</div>' +
     '</section>' +
     '<button id="wsre-assistant-button" type="button" aria-haspopup="dialog" aria-expanded="false">' +
       '<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>' +
@@ -169,8 +169,40 @@
     lines.push('', 'Thank you.');
     var subject = enquiry.kind + (enquiry.address ? ' — ' + enquiry.address : '');
     var mailto = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
-    bot('Your enquiry is ready. Tap “Send by email” and your email app will open with the details filled in — just press send there.\n\n' + lines.slice(4).join('\n'), [
-      { label: 'Send by email', href: mailto },
+    var summary = lines.slice(4).join('\n');
+    bot('Your enquiry is ready. Tap “Send enquiry” and it will be emailed straight to Joe.\n\n' + summary, [
+      { label: 'Send enquiry', run: function () {
+          bot('Sending…');
+          var payload = {
+            _subject: subject + ' — westernsydneyre.com assistant',
+            _template: 'table',
+            enquiry: enquiry.kind + (enquiry.type ? ' — ' + enquiry.type : ''),
+            name: enquiry.name,
+            contact: enquiry.contact
+          };
+          if (/@/.test(enquiry.contact)) payload.email = enquiry.contact;
+          if (enquiry.address) payload.property_address = enquiry.address;
+          if (enquiry.details) payload.details = enquiry.details;
+          fetch('https://formsubmit.co/ajax/' + EMAIL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload)
+          }).then(function (r) { return r.json(); }).then(function (data) {
+            if (data && (data.success === true || data.success === 'true')) {
+              bot('Sent — thanks ' + enquiry.name.split(' ')[0] + '. Joe has been emailed your enquiry and will reply as soon as he can.', [
+                { label: 'Call Joe', href: JOE_PHONE_LINK },
+                { label: 'Start again', run: function () { bot('How can I help?', mainActions()); } }
+              ]);
+            } else { throw new Error('not sent'); }
+          }).catch(function () {
+            bot('Sorry, that did not send just now. Tap “Send by email” to send it from your email app instead, or call Joe on ' + JOE_PHONE + '.', [
+              { label: 'Send by email', href: mailto },
+              { label: 'Call Joe', href: JOE_PHONE_LINK },
+              { label: 'Call Dany', href: DANY_PHONE_LINK }
+            ]);
+          });
+        } },
+      { label: 'Send by email instead', href: mailto },
       { label: 'Call Joe', href: JOE_PHONE_LINK },
       { label: 'Call Dany', href: DANY_PHONE_LINK },
       { label: 'Start again', run: function () { bot('How can I help?', mainActions()); } }
