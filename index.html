@@ -34,7 +34,7 @@ h2{font-size:clamp(34px,4.4vw,54px);line-height:1.05;letter-spacing:-.04em;color
 .property{padding:0;overflow:hidden}.property .visual{height:220px;background:#f5f6f7;overflow:hidden}.property .visual img{width:100%;height:100%;display:block;object-fit:cover}.gallery{position:relative;height:220px;background:#f5f6f7;overflow:hidden}.gallery-track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.gallery-track::-webkit-scrollbar{display:none}.gallery-track img{flex:0 0 100%;width:100%;height:100%;display:block;object-fit:cover;scroll-snap-align:start}.gallery-count{position:absolute;right:12px;bottom:12px;background:rgba(16,24,32,.85);color:#fff;font-size:13px;font-weight:800;padding:5px 9px;border-radius:999px}.gallery-btn{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:var(--navy);font-size:24px;line-height:1;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.2)}.gallery-btn.prev{left:10px}.gallery-btn.next{right:10px}.property .body{padding:26px}
 .tag{display:inline-block;background:var(--brand2);color:#fff;font-weight:900;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:7px 10px}.price{font-weight:900;color:var(--navy);font-size:19px;margin-top:16px}.meta{color:var(--muted);font-size:15px}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--navy);color:#fff}.stat{padding:42px 30px;border-right:1px solid rgba(255,255,255,.18);text-align:left}.stat:last-child{border:0}.stat b{display:block;font-size:44px;letter-spacing:-.04em;color:var(--brand2)}.stat span{color:#e4e8eb}
-.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:0 0 38px}.person{display:flex;align-items:center;gap:22px;background:#fff;border:1px solid var(--line);padding:22px}.person img{width:118px;height:118px;border-radius:50%;object-fit:cover;border:5px solid var(--brand2)}.person b{display:block;color:var(--navy);font-size:25px}.person span{color:var(--muted)}.person .contact{display:block;margin-top:8px;line-height:1.7}.person .contact a{color:var(--brand);font-weight:bold;word-break:break-all}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:0 0 38px}.person{display:flex;align-items:center;gap:22px;background:#fff;border:1px solid var(--line);padding:22px}.person img{width:118px;height:118px;border-radius:50%;object-fit:cover;border:5px solid var(--brand2)}.person b{display:block;color:var(--navy);font-size:25px}.person span{color:var(--muted)}.person .contact{display:block;margin-top:8px;line-height:1.7}.person .contact a{color:var(--brand);font-weight:bold;white-space:nowrap;word-break:normal;overflow-wrap:normal}
 .stars{color:#05a9c5;letter-spacing:3px;font-size:19px}.review p{font-size:18px;color:var(--ink)}
 .areas{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.areas a{padding:28px;font-size:21px;font-weight:900;color:var(--navy);border-right:1px solid var(--line)}.areas a:last-child{border:0}.areas a:hover{background:var(--brand2);color:#fff}
 .cta{background:var(--brand);color:#fff;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{color:#fff;margin:0}.cta p{margin:10px 0 0;color:#fff}.cta a{background:#fff;color:var(--navy);padding:16px 24px;font-weight:900;white-space:nowrap}
@@ -87,6 +87,18 @@ form input,form select,form textarea{background:#eef3f6!important}
 .contact-points p{margin:0 0 16px;color:var(--muted);font-size:18px}
 .contact-points b{color:var(--navy)}
 @media(max-width:900px){.contact-wrap{grid-template-columns:1fr}.contact-form{grid-template-columns:1fr}.contact-card{padding:24px}}
+
+/* Team email: keep on one line on mobile */
+.person>div{min-width:0;flex:1}
+.person .contact a{white-space:nowrap;word-break:normal;overflow-wrap:normal}
+@media(max-width:600px){
+#meet-the-team .wrap,.wrap:has(>.team){padding-left:16px;padding-right:16px}
+.person{gap:12px;padding:16px}
+.person img{width:68px;height:68px;flex:0 0 68px}
+.person b{font-size:22px}
+.person span{font-size:15px}
+.person .contact{font-size:13.5px;letter-spacing:-.02em;line-height:1.65}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"RealEstateAgent","name":"Western Sydney Real Estate","url":"https://westernsydneyre.com/","telephone":"+61470529663","address":{"@type":"PostalAddress","streetAddress":"Level 4, WOTSO, Westpoint, 17 Patrick St","addressLocality":"Blacktown","addressRegion":"NSW","postalCode":"2148","addressCountry":"AU"}}</script>
 </head>
