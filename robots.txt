@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://westernsydneyre.com/sitemap.xml
